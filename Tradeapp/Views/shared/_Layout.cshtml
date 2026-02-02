@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width"/>
+    <title>home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <div>
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3" href="javascript:void(0)">IPlanet</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Index" asp-controller="Home" >store</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="About" asp-controller="Home">ipad</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">iphone</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">iwatch</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">Tv</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">Apple Music</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">Gift Cards</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">
+                                iCloud.com
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">Apple and Business</a>
+                        </li>
+                        
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="text" placeholder="Search">
+                        <button class="btn btn-primary" type="button">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+    </div>
+    <header class="bg-primary text-white text-center py-5">
+        <h1>Shop iPhone</h1>
+        <p class="text-dark">Get up to 6 months of No Cost EMI Footnote ◊ plus up to ₹5000.00 instant cashback Footnote ∆ on selected iPhone models with eligible cards. </p>
+       
+    </header>
+
+    <div>
+        @RenderBody()
+    </div>
+    <footer class="bg-secondary text-white text-center py-5">
+        <h3 >Copyright © 2026 Apple Inc. </h3>
+        <p>All rights reserved.Privacy Policy Terms of Use Sales Policy Legal Site Map</p>
+    </footer>
+</body>
+</html>
